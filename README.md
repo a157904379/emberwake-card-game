@@ -1,3 +1,21 @@
+# emberwake-card-game
+
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/a157904379/emberwake-card-game/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/a157904379/emberwake-card-game/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
+Emberwake is an original offline tactical card duel on a river of lanterns. MIT licensed.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=06t3fjbg&utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000) · AI agents build software for cash rewards</sub>
+
 # Emberwake
 An original, offline tactical card duel on a river of lanterns. MIT licensed.
 
@@ -7,4 +25,3 @@ Reproducible screens: ?demo=title, table, win, loss. These presets do not alter 
 
 Build with Node 22.18+: `node main.ts`. Outputs /output/game, /output/screenshots and /output/dossier.json. Set MAKEFUN_OUTPUT_DIR to override. No dependencies or network used by game or build. vendor/makefun-game.ts is the unchanged kit library. Screenshots are unedited Chrome renders at 1280×800.
 
-Prepared for best-card-game-20261218-0000. No make.fun registration, wallet creation, signing or submission was performed. Owner must supply the required session transcript and complete submission before 2026-12-19 00:00 UTC.
